@@ -3,3 +3,4 @@ __output__
 .venv/
 .archvisual-python.lock
 .archvisual-release.lock
+dataviewer/static/data/*.json

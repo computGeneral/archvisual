@@ -1,0 +1,63 @@
+{
+  "purpose": "Fixed 2026-11-12 FAIL82/max12 offline evidence inspection; not a general report generator.",
+  "authorization": "2026-12-06 archive of approved completed private source; temporary regression waiver.",
+  "baseline_input_sha256": {
+    "statistic-hover-original.json": "9efa58b9b33473386a871083ff604b2885c87706c008cf2e3461bf9af4f2b938",
+    "statistic-hover-layers.json": "4898ceb9d029ee5c6dda9d833ad0b564e14f35a36160b4ce709c10e71f2526e9",
+    "result.json": "5343f462f19d84f147c85d5078869ad2373471f555af9f89577e45e308c7870e",
+    "colors.csv": "dff12506b2c7d63724cd38355e88cfce7200390de0ccde2b1f51933b33a21105"
+  },
+  "captured_source_sha256": {
+    "dataviewer/static/js/metric_heat.js": "14246c99b0278108abe739e643bd5a855d15e02c0cdf76724dab627b7f539a84",
+    "dataviewer/static/js/metric_heat_canvas.js": "6b953e34eaaec1e1e5c55083072ff7c61855b399b34ad7c5b9f0286125af7261",
+    "dataviewer/static/js/echarts.min.js": "42f8329d989b6f6539dd2b15bbdf0d82025762ac112fbb60dc57b27d7bcf3946",
+    "dataviewer/templates/metricviewer.html": "b08b6b9960284b118ec6d2564ea943378157e3f4c52cd5880c4f5e288a205775",
+    "scripts/test_heat_canvas_browser.cjs": "717997f5d62ffd25d6d9c483c98c7f3123b62c4d556a49c2be0fd7cc54157415",
+    "scripts/heat_test_support.cjs": "9cccdcb9ac2d451673f5da0d4d751436c9c0477d7996b0ba1d58fba2689f1d1e"
+  },
+  "sources": [
+    {
+      "original_path": "__output__/heat_hover_offline_review_20261112_lEdiMk/rgba-review/review_rgba.cjs",
+      "original_sha256": "0cb9352dc9918036bbbd57c53be9754ffed64e10004c638e45b69c61fa8d8f55",
+      "maintained_path": "scripts/heat_evidence_inspection/review_rgba.cjs",
+      "maintained_sha256": "576c0925f69ccd542f9d5189793d457ed4aa67ac66d72e982ed6394bfbcc54df",
+      "adaptation": "Explicit read-only fixed input and new output paths; pin original bytes; keep full RGBA analysis body unchanged."
+    },
+    {
+      "original_path": "__output__/heat_hover_offline_review_20261112_lEdiMk/source-review/review.cjs",
+      "original_sha256": "c357ffd493b2ba9afd482d8d75738b22fdf802a26c9a8ba4a01a3bcfd68957dc",
+      "maintained_path": "scripts/heat_evidence_inspection/review_source.cjs",
+      "maintained_sha256": "656e7be267da6c8131990f80797c5babac3fe6492113edf0571ffd7d63c442f3",
+      "adaptation": "Explicit source/evidence/new-output paths; pin original evidence; retain source drift reporting and old limitations."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "__output__/heat_hover_offline_review_20261112_lEdiMk/INPUTS.json",
+      "sha256": "e352935887d403f400658ebb06ec48e29fcfa589d8d3eda2de743e0c03447506"
+    },
+    {
+      "path": "__output__/heat_hover_offline_review_20261112_lEdiMk/RESULT.md",
+      "sha256": "2d54050f1536defabf6305ccaf6d146e65f471f8cc1aedbc6701e780e62d4f54"
+    },
+    {
+      "path": "__output__/heat_hover_offline_review_20261112_lEdiMk/candidate-review/REVIEW.md",
+      "sha256": "e7ebab6d4be117a513d77e99d94a25e8e93233b0be995355ab64c549ba33bf6f"
+    },
+    {
+      "path": "__output__/heat_hover_offline_review_20261112_lEdiMk/rgba-review/REPORT.md",
+      "sha256": "fb2deb59957505a79ee63888a025c06b94f91fea87c1342003616fd0e9d05d13"
+    },
+    {
+      "path": "__output__/heat_hover_offline_review_20261112_lEdiMk/source-review/FINDINGS.md",
+      "sha256": "48cf9263501d4aa2a4b77795a0215c263ed30ec958de9fd8104d0033663f8fe1"
+    }
+  ],
+  "current_validation": {
+    "node_syntax": "PASS",
+    "fixed_data_execution": "NOT_RUN_ARCHIVE_WAIVER",
+    "framework": "NOT_RUN_ARCHIVE_WAIVER"
+  },
+  "followup_owner": "01a19b4d-abaa-7671-b8e0-24c09fcfa028",
+  "followup_trigger": "Scoped offline verification against the same pinned historical bytes; browser diagnosis remains a separate authorization."
+}

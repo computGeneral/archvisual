@@ -1,0 +1,32 @@
+{
+  "purpose": "Archive five reviewed evidence-I/O failure cases without changing assertions.",
+  "source": {
+    "path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/sampler/test_sink_failures.cjs",
+    "sha256": "a0cf223cd3d7927d6178ac0c0a1bbe6523430f9a84ca1416a7d43836a181dc5c"
+  },
+  "historical_result": {
+    "path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/sampler/sink-fixtures-run-01/RESULT.json",
+    "sha256": "e7eb714d412bb656d5ffd20638889a7e53bc407492a8893f5d31704d7b5dd3fa",
+    "raw_exit": 0,
+    "cases": 5,
+    "tested_sources": {
+      "test.cjs": "cb23978d09f6fff37b8655453f2e7ccbf64d6ff4b31bc691092044367d4998af",
+      "test_sink_failures.cjs": "a0cf223cd3d7927d6178ac0c0a1bbe6523430f9a84ca1416a7d43836a181dc5c",
+      "adapter.cjs": "8e33409bc40c9d0e1925f8b49c7b2732c79695ac236df6be9a9fe1bb97d52507",
+      "support.cjs": "8dc6c6c393994ba8de2a3b2d262e8aea5b3d47204e1d24a837ae12138e8fbae5",
+      "existing_page_sampler.cjs": "85378424a86cf72186a7dcd112b50819051f440d78d2a94e1f5f187cc7dd74f5",
+      "page_observation.cjs": "8f72d5182c0e3371943fd445d1c91202372bfdcbcbfb625659dc4a13ef894e98",
+      "collector.cjs": "328d56b5bb349f9ad809220cb284789ccbb27fb1ed85d93b133090e770cbffda",
+      "predicate.cjs": "8fab4a2f33032fb8cd5d77b058e824d33714fb3aafaa42ebb5286ced05394ba8"
+    }
+  },
+  "current_validation": {
+    "source": "BYTE_IDENTICAL",
+    "node_syntax": "PASS",
+    "fixture_execution": "NOT_RUN_ARCHIVE_WAIVER",
+    "framework": "NOT_RUN_ARCHIVE_WAIVER"
+  },
+  "authorization": "2026-12-06 temporary archive integration and regression waiver",
+  "followup_owner": "01a19b4d-abaa-7671-b8e0-24c09fcfa028",
+  "followup_trigger": "Scoped offline validation resumed with current helper identities. No browser or real cleanup authorization implied."
+}

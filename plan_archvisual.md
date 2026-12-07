@@ -1,5 +1,30 @@
 # ArchVisual MetricViewer Heat mode 实现与验收
 
+## 参数与观测点整理（2026-12-01）
+
+- 本次仅核对元数据和已使用计数实例，并更新本线文档；开发、浏览器验证及提交继续暂停。
+  [spec 的来源条款](spec_archvisual.md#架构参数与观测点来源2026-12-01-整理)引用
+  [参数表](../common/params/param_def.csv) 的 `STA_WAVEFORM_SAMPLE_DURATION`、
+  `GPU_FREQ_GHZ` 及 [计数器表](../common/counters/counter_def.csv)，不复制版本值，
+  不引入父仓运行依赖。没有本线新增架构键或采集观测点需要直接写入共享 CSV。
+- 历史逐格核对的四个请求字节计数名称未在首次计数器表快照找到精确模板。
+  Perfmodel 已回传生产端实际行为，见[回执及源码快照](../__output__/profanalyz/param_counter_audit_20261201_fyboLD/producer_reply_sBPLLC/RESULT.md)：
+  `CacheBase.memory_access` 在 R 与 W/E 分支均累计 `R_REQ_BYTES`，不能只按名称
+  宣称旧输入表示纯读流量。该通用方法的行为不证明每个具体实例都曾收到写请求，
+  也不改变历史逐格数值一致性检查的范围。
+  10:35:27 的[生产方逐项清单](../__output__/perfmodel/param-counter-source-audit-20261201-sTproa/PRODUCER_REVIEW_44.tsv)
+  将这四个名称均列为 `producer_only`：只有生产端/历史输出依据，尚无正式目录
+  映射。其他三个计数模板的登记及共享表 RELEASE 不解决这四项，也不授权改加载器。
+  待 Perfmodel 与中央明确正式定义及映射；保持原始名称、数值和显示行为。
+- 新的静态发现：`dataviewer/views.py` 两个 CSV→H5 路径仍给 `ClockGHz` 写入
+  硬编码常量。该常量不是本线已确认的架构频率，也不能登记成新的硬件默认值。
+  纠正它需要明确外部 CSV 缺频率时的元数据合同，并保留独立仓库运行边界；本次
+  不擅自用父表当前值填充、不改实现。`SamplePeriod` 缺失留空的既有裁决不变。
+- 证据与精确名称见父工程
+  `__output__/profanalyz/param_counter_audit_20261201_fyboLD/`。
+  此记录与旧浏览器/性能结果分开，不重跑旧矩阵。共享计数登记由生产方/中央协调，
+  本线无共享 CSV 写入；没有运行浏览器/backend/native、安装环境或修改 index。
+
 ## 用户批准与当前状态
 
 - 2026-11-02：用户 review 实现方案后明确回复“同意方案，开始实现”。

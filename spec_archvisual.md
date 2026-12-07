@@ -5,6 +5,29 @@
 2026-11-02，用户批准在现有 MetricViewer 中增加 `Mode: Line / Heat` 的实现方案。
 本入口记录该功能及后续 Metric/Trace 联动修复的设计边界；任务状态与验收证据见 [plan_archvisual.md](plan_archvisual.md)。
 
+## 架构参数与观测点来源（2026-12-01 整理）
+
+ArcheXplor 数据生产方的参数定义、单位、版本值、默认值和范围以
+[param_def.csv](../common/params/param_def.csv) 为真源；原始架构观测点、计数器名
+和实例范围以 [counter_def.csv](../common/counters/counter_def.csv) 为真源。
+这两处是父工程的数据合同引用，不是 ArchVisual 独立仓库的运行依赖，不增加父仓
+CSV 或 Python 环境的运行时读取。
+
+- ArcheXplor/Profanalyz 文件中的 `config.SamplePeriod` 对应生产时有效的
+  `STA_WAVEFORM_SAMPLE_DURATION`，`config.ClockGHz` 对应 `GPU_FREQ_GHZ`；
+  不在本线复制一套架构默认值。具体导出关系见
+  [Profanalyz 参数引用](../profanalyz/spec_profanalyz.md#参数与计数器真源引用2026-12-01-整理)。
+- 查看文件时使用文件自身元数据，不能拿当前参数表覆盖历史输入；缺少采样周期的
+  文件仍按已批准合同留空，不推断或补值。非 ArcheXplor 的外部数据由其生产方说明
+  元数据来源，不假称已匹配某个架构版本。
+- metric 名称与实例原样保留。历史输入的 `L2I_R_REQ_BYTES`、`L1I_R_REQ_BYTES`、
+  `L1S_R_REQ_BYTES`、`L1V_R_REQ_BYTES` 需要生产方完成与计数器真源的登记/映射；
+  Viewer 不自行创建别名、不改变计数含义。`PA_` 来源标识引用
+  [Profanalyz 数据与命名合同](../profanalyz/spec_profanalyz.md#数据与命名合同)。
+- Heat 色标、显示统计、CSS 尺寸、缩放及诊断资源预算属于软件展示或验证设置，
+  不作为新的模型/硬件参数或计数器登记。历史测试数据和实测结果保留原时点，
+  不作为架构参数值表。本次没有新增共享模块行为裁决。
+
 ## 数据与显示合同
 
 - 复用现有 H5 `/data` 与 `/config`：`data` 的行是 sample，列是 metric；`config` 可含 `ClockGHz`、`SamplePeriod`。Heat 按 H5 原始 sample 顺序和标签显示，不推断物理时间单位。
