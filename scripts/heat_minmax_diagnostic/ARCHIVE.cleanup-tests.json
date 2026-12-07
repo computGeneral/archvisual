@@ -1,0 +1,58 @@
+{
+  "purpose": "Archive reviewed mock-only cleanup fixtures beside the already committed implementation.",
+  "authorization": "2026-12-06 historical/private source integration; temporary archive regression waiver.",
+  "original_subject_sha256": "0eb4b5abbb162bcc779a1e8f8ff271076c22ae145ff632d0fe0317b3df32b958",
+  "current_subject": "scripts/heat_minmax_diagnostic/local_cleanup.py",
+  "current_subject_sha256": "7fff5d8affd02e64742ecd98db272724a0ccd608772dcfa48ba2a504e45eecb1",
+  "subject_delta": "The maintained subject additionally records owned descendant identities; no subject edit in this archive.",
+  "sources": [
+    {
+      "path": "scripts/heat_minmax_diagnostic/test_local_cleanup.py",
+      "original_path": "__output__/heat_backend_cleanup_prepare_20261112_nmYBVk/test_local_cleanup.py",
+      "original_sha256": "8c175485aa9a839dda50b6f1275f6f3a37b54c5336f72095283dd64ecba11193",
+      "current_sha256": "02379e4d63973195afcdcdfcd73e687e1f31529b5eefbc4c0f259a78138208d2",
+      "before": "ABSENT",
+      "adaptation": "main evidence output path only",
+      "test_assertions_ast_unchanged": true
+    },
+    {
+      "path": "scripts/heat_minmax_diagnostic/test_backend_cleanup.py",
+      "original_path": "__output__/heat_backend_cleanup_prepare_20261112_nmYBVk/test_backend_cleanup.py",
+      "original_sha256": "2b8226bc516e05c4533447aa4f963e00b4838ca7c1535c23fe6251b12afec122",
+      "current_sha256": "679e90ca5e4fa1babb292a71a9637497a67455e6fbe1a907d7f7889c23b628e0",
+      "before": "ABSENT",
+      "adaptation": "main evidence output path only",
+      "test_assertions_ast_unchanged": true
+    }
+  ],
+  "historical_evidence": [
+    {
+      "path": "__output__/heat_backend_cleanup_prepare_20261112_nmYBVk/fixtures/run-01.json",
+      "sha256": "caf28fe4d087e16067438025ef7d551fa9b4d7278cbbd0a93c4662e0dbeb73d6",
+      "tests_run": 16,
+      "fixture_cases": 102,
+      "success": true,
+      "source_sha256_before": "0eb4b5abbb162bcc779a1e8f8ff271076c22ae145ff632d0fe0317b3df32b958"
+    },
+    {
+      "path": "__output__/heat_backend_cleanup_prepare_20261112_nmYBVk/backend-fixtures/run-01.json",
+      "sha256": "b376ddd7dea0b401249f57ed1fb8bc3b14a47bc5789845b3333c5574fd94c0da",
+      "tests_run": 25,
+      "fixture_cases": 74,
+      "success": true,
+      "source_sha256_before": "0eb4b5abbb162bcc779a1e8f8ff271076c22ae145ff632d0fe0317b3df32b958"
+    },
+    {
+      "path": "__output__/heat_backend_cleanup_prepare_20261112_nmYBVk/review/FINAL_REVIEW.md",
+      "sha256": "b7d63f4ee93ea66407a41bbb2efe7dfc172c185c1ee63f7a718c499ebd69a83e"
+    }
+  ],
+  "current_validation": {
+    "syntax": "PASS",
+    "assertion_ast": "UNCHANGED",
+    "functional_fixture_execution": "NOT_RUN_ARCHIVE_WAIVER",
+    "framework": "NOT_RUN_ARCHIVE_WAIVER"
+  },
+  "followup_owner": "01a19b4d-abaa-7671-b8e0-24c09fcfa028",
+  "followup_trigger": "Resume the scoped offline verification with current source identities; real cleanup/browser require separate authorization."
+}
