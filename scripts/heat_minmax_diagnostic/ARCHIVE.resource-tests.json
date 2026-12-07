@@ -1,0 +1,53 @@
+{
+  "purpose": "Archive original-viewport evidence-budget fixtures, not a real window or new budget decision.",
+  "authorization": "2026-12-06 historical/private source integration; temporary archive regression waiver.",
+  "sources": [
+    {
+      "path": "scripts/heat_minmax_diagnostic/test_resource_limits.py",
+      "original_path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/test_resource_limits.py",
+      "original_sha256": "4b232611b4ca32e83d4074b496d88448f57a71c973544a011e5ff4ce60b92f94",
+      "current_sha256": "4b232611b4ca32e83d4074b496d88448f57a71c973544a011e5ff4ce60b92f94",
+      "before": "ABSENT",
+      "adaptation": "byte-identical"
+    },
+    {
+      "path": "scripts/heat_minmax_diagnostic/test_resource_limits.cjs",
+      "original_path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/test_resource_limits.cjs",
+      "original_sha256": "d819b6fd327c0f5a44c713126803262b7876e09e5ab83a641dfcf9b137d0b6bc",
+      "current_sha256": "8d53b78bee0d24cd19c66f400cdbf9a7f70d77910c4502bb104cefeb17c4e018",
+      "before": "ABSENT",
+      "adaptation": "scenario relative import only"
+    },
+    {
+      "path": "scripts/heat_minmax_diagnostic/fixtures/original_viewport.json",
+      "original_path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/SCENARIO.json",
+      "original_sha256": "278ea102628175769c3dff69f4775a53e9db3e82b551707caf37f8b7725bdb4d",
+      "current_sha256": "278ea102628175769c3dff69f4775a53e9db3e82b551707caf37f8b7725bdb4d",
+      "before": "ABSENT",
+      "adaptation": "byte-identical"
+    }
+  ],
+  "historical_evidence": [
+    {
+      "path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/resource-checks-01/RESULT.json",
+      "sha256": "6423b7b85e3a916a2e5b3a39d6c5d63e5c8c4e04c37f68b835cf9d955e582d9e"
+    },
+    {
+      "path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/resource-receipt-checks-02/RESULT.json",
+      "sha256": "c247b017038a9a92079822eba0406fdd5d0625b9c7df4230322bd6f045a93602"
+    },
+    {
+      "path": "__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/INDEPENDENT_REVIEW_TRANSCRIPT.json",
+      "sha256": "a964801f7873a1fc422effe3c2a76b77220c4ff60cb177ff1044f17f976d8547"
+    }
+  ],
+  "current_validation": {
+    "python_syntax": "PASS",
+    "node_syntax": "PASS",
+    "functional_fixture_execution": "NOT_RUN_ARCHIVE_WAIVER",
+    "framework": "NOT_RUN_ARCHIVE_WAIVER"
+  },
+  "fixture_restriction": "original_viewport.json retains historical paths and metadata; it is synthetic test input, never an executable grant or a new preparation.",
+  "followup_owner": "01a19b4d-abaa-7671-b8e0-24c09fcfa028",
+  "followup_trigger": "Resume scoped offline verification on current sources; no browser/backend launch is permitted by these fixtures."
+}

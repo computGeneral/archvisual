@@ -1,0 +1,45 @@
+{
+  "mode": "statistic-minmax-pointer",
+  "scope": "series2/ramp/row0/min-max-leave-neutral-min/DPR1/16px/normal",
+  "viewport_approved": true,
+  "viewport": {
+    "width": 1500,
+    "height": 900
+  },
+  "viewport_decision": "ORIGINAL_VIEWPORT_RETAINED_CENTRAL_RESOURCE_DECISION",
+  "original_viewport": {
+    "width": 1500,
+    "height": 900
+  },
+  "original_chart_size": [
+    1316,
+    848
+  ],
+  "row_height": 16,
+  "dpr": 1,
+  "column_width": 1,
+  "names": [
+    "ramp",
+    "zero",
+    "constant",
+    "missing_metric",
+    "signed",
+    "mixed",
+    "fraction"
+  ],
+  "sample_count": 10000,
+  "max_canvas_pixels": 1115968,
+  "total_output_budget_bytes": 134217728,
+  "sampler_budget_bytes": 83886080,
+  "controller_failure_reserve_bytes": 33554432,
+  "supervisor_reserve_bytes": 16777216,
+  "body_finalize_reserve_ms": 2000,
+  "sampler_root": "/mnt/data/archexplor/__output__/arch_minmax_original_viewport_prepare_20261113_9mdj11jp/sampler",
+  "sampler_bundle_sha256": "d4538d3557dc81db3a6f888634fc9a3b3804f6a30af002848cacc0688386ec1c",
+  "data_placement": "Linux original absolute paths, no input relocation or remote transfer",
+  "missing_semantics": "NOT_EVALUATED",
+  "note": "Central approved resource-only adjustment. Original viewport/semantics retained; no live execution grant.",
+  "max_raw_bytes": 25165824,
+  "expected_hover_layer": true,
+  "sampler_metadata_forecast_bytes": 655360
+}
