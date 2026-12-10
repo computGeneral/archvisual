@@ -1,8 +1,14 @@
 blosc2==2.3.0
+# Transitive runtime pins used by blosc2 and Django in the parent workspace.
+ndindex==1.10.1
+msgpack==1.2.4
+asgiref==3.13.0
+sqlparse==0.6.1
 django==4.2.23
+
 django-cors-headers==4.4.0
-numexpr==2.8.6
-numpy==1.24.4
-pandas==2.0.3
+numexpr==2.8.7
+numpy==1.26.4
+pandas==2.2.3
 nuitka==4.0.3
 tables==3.10.1
