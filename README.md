@@ -33,8 +33,12 @@ with their dependencies. Nuitka is needed for compilation.
 Scripts use installed packages without comparing versions, creating a virtual
 environment or installing dependencies. A missing or incompatible dependency
 reports its actual import/build error. `requirements.txt` remains a reference
-version list and a dependency input for the parent workspace; running and
-building ArchVisual do not read it or require matching versions.
+version list and a dependency input for the parent workspace. Release-only
+compiler pins are in `requirements-release.txt`, so preparing the parent's
+runtime environment does not install Nuitka. Provision that pin separately for
+a release build under the intended environment's package-management policy.
+Running and building ArchVisual do not read either file or require matching
+versions.
 
 If a package is missing, install it into the Python environment you intend to
 use. For example, `python3 -m pip install tables` installs that
