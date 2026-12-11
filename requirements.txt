@@ -10,5 +10,7 @@ django-cors-headers==4.4.0
 numexpr==2.8.7
 numpy==1.26.4
 pandas==2.2.3
+# Release-only compiler. workspace_python.py filters this entry from the
+# wheel-only common runtime; retain this pin for standalone release provisioning.
 nuitka==4.0.3
 tables==3.10.1
